@@ -1,0 +1,11 @@
+
+***
+Welcome to the ClassesData wiki!
+***
+{| class="infobox" style="width: 10em;"
+|-
+| {{Composition bar|70|100|hex=pink}}
+|-
+| class="thumbcaption" | 70% of women with breast cancer have no known risk factors
+|}
+
