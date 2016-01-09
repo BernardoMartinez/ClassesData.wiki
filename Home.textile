@@ -20,3 +20,4 @@ There are two types of computer graphics: raster graphics, where each pixel is s
 </code></pre>
 
 ***
+!https://en.wikipedia.org/wiki/Modulation#/media/File:Amfm3-en-de.gif!
