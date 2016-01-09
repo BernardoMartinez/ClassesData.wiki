@@ -2,6 +2,10 @@
 ***
 Welcome to the ClassesData wiki!
 ***
+
+
+There are two types of computer graphics: raster graphics, where each pixel is separately defined (as in a digital photograph), and vector graphics, where mathematical formulas are used to draw lines and shapes, which are then interpreted at the viewer's end to produce the graphic. Using vectors results in infinitely sharp graphics and often smaller files, but, when complex,like vectors take time to render and may have larger file sizes than a raster equivalent.
+<pre><code>
 {| class="infobox" style="width: 10em;"
 |-
 | {{Composition bar|70|100|hex=pink}}
@@ -9,3 +13,6 @@ Welcome to the ClassesData wiki!
 | class="thumbcaption" | 70% of women with breast cancer have no known risk factors
 |}
 
+
+
+</code></pre>
