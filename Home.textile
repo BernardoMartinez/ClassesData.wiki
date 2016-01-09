@@ -16,7 +16,7 @@ There are two types of computer graphics: raster graphics, where each pixel is s
 |}
 
 
-!https://en.wikipedia.org/wiki/Modulation#/media/File:Amfm3-en-de.gif!
+!https://www.google.com/search?q=HOUSE&espv=2&biw=1280&bih=608&site=webhp&source=lnms&tbm=isch&sa=X&ved=0ahUKEwj54JyJx5vKAhWLXBQKHUoCA0gQ_AUIBigB#imgrc=WmQPpVT0rQWtMM%3A!
 </code></pre>
 This article uses material from the Wikipedia article <a href="http://en.wikipedia.org/wiki/Metasyntactic_variable">"Metasyntactic_variable"</a>, which is released under the <a href="http://creativecommons.org/licenses/by-sa/3.0/">Creative Commons Attribution-Share-Alike License 3.0</a>.
 ***
